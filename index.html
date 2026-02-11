@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour Nina ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+        background: url('coeur.png') no-repeat center center fixed;
+        background-size: cover;
+        }
+        /* Overlay sombre pour lisibilité */
+        body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 0;
+        }
+
+
+        .container, footer {
+        position: relative;
+        z-index: 1;
+        color: white;
+        text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+        }
+
+
+        .letters a {
+        color: white !important;
+        }
+
+
+        .letters a:hover {
+        color: #ffd6e7 !important;
+        }
+</style>
+    </style>
+</head>
+
+<!-- 🎬 Écran de démarrage -->
+<div id="start-screen">
+    <div class="start-box">
+        <h2>⚠️ Attention</h2>
+        <p>Ce site est très dangereux.<br>Cliquer à tes risques et périls.</p>
+        <button id="start-button">Clique ici si tu oses 😏</button>
+    </div>
+</div>
+
+
+<body>
+    <div class="container">
+        <h1>NINA</h1>
+        <div class="letters">
+            <a href="p.html">P</a>
+            <a href="o.html">O</a>
+            <a href="r.html">R</a>
+            <a href="t.html">T</a>
+            <a href="e.html">E</a>
+            <a href="s.html">S</a>
+        </div>
+    </div>
+</body>
+
+<!-- petit message en bas -->
+<footer style="margin:40px 0 20px 0; font-size:0.9rem; opacity:0.7;">
+je t'aime ❤️
+</footer>
+
+<!-- 🎵 Musique -->
+<audio id="bg-music" loop>
+    <source src="musique.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const startButton = document.getElementById("start-button");
+    const startScreen = document.getElementById("start-screen");
+    const music = document.getElementById("bg-music");
+
+    if (startButton) {
+        startButton.addEventListener("click", function() {
+            music.play();
+            startScreen.style.opacity = "0";
+            setTimeout(function() {
+                startScreen.style.display = "none";
+            }, 500);
+        });
+    }
+
+});
+</script>
+
+</html>
